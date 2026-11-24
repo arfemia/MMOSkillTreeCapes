@@ -1,11 +1,11 @@
 # MMO Skill Capes - Standalone Asset Pack
 
-A pure Hytale asset pack that adds 20 mastery capes: one per skill, plus a Master Cape for a total level of 1500. No Java code; the items render and exist on any Hytale server that loads this pack beside MMO Skill Tree.
+A pure Hytale asset pack that adds 27 mastery capes: one per skill, plus a Master Cape for a total level of 1500. No Java code; the items render and exist on any Hytale server that loads this pack beside MMO Skill Tree.
 
 ## What's included
 
-- **20 cape items** (`Server/Item/Items/Armor/Capes/Cape_*.json`):
-  - Cape_Master + 19 skill capes (Acrobatics, Archery, Artillery, Axes, Blunt, Building, Crafting, Daggers, Defense, Excavation, Fishing, Harvesting, Magic, Mining, Polearms, Staves, Swords, Unarmed, Woodcutting).
+- **27 cape items** (`Server/Item/Items/Armor/Capes/Cape_*.json`):
+  - Cape_Master + 26 skill capes (Acrobatics, Arcane, Archery, Artillery, Axes, Blunt, Building, Crafting, Daggers, Defense, Earth, Excavation, Fire, Fishing, Harvesting, Ice, Life, Lightning, Magic, Mining, Polearms, Staves, Swords, Unarmed, Void, Woodcutting).
 - **Custom rarity** `MMO_Skill_Cape` (`Server/Item/Qualities/MMO_Skill_Cape.json`): gold tooltip, custom slot/tooltip frames, "Drop_Legendary" particles.
 - **Localized names + descriptions** for all 9 supported locales (en-US, de-DE, es-ES, fr-FR, hu-HU, it-IT, pt-BR, ru-RU, tr-TR).
 - **Shared model** `Cape_Skill.blockymodel` plus per-cape PNG textures, inventory icons, and quality UI textures.
@@ -28,7 +28,7 @@ The [MMO Skill Tree plugin](https://wintergreen-solutions.com) bundles **the sam
 
 ## Known asset gaps
 
-Three capes have no art of their own yet: `Cape_Skill_Fishing`, `Cape_Skill_Artillery` and `Cape_Skill_Magic` borrow the Blunt cape's texture and icon until theirs are drawn.
+Ten capes have no art of their own yet: `Cape_Skill_Fishing`, `Cape_Skill_Artillery` and `Cape_Skill_Magic` borrow the Blunt cape's texture and icon until theirs are drawn, and each school of magic's cape (Arcane, Fire, Ice, Lightning, Earth, Void, Life) is a child of `Cape_Skill_Magic` with its own name, so it borrows the same.
 
 ## Build (from source)
 

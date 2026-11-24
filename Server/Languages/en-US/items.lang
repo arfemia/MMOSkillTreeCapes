@@ -52,6 +52,27 @@ Cape_Skill_Fishing.description = Awarded for mastering Fishing.
 Cape_Skill_Magic.name = Magic Mastery Cape
 Cape_Skill_Magic.description = Awarded for mastering Magic.
 
+Cape_Skill_Arcane.name = Arcane Mastery Cape
+Cape_Skill_Arcane.description = Awarded for mastering Arcane.
+
+Cape_Skill_Fire.name = Fire Mastery Cape
+Cape_Skill_Fire.description = Awarded for mastering Fire.
+
+Cape_Skill_Ice.name = Ice Mastery Cape
+Cape_Skill_Ice.description = Awarded for mastering Ice.
+
+Cape_Skill_Lightning.name = Lightning Mastery Cape
+Cape_Skill_Lightning.description = Awarded for mastering Lightning.
+
+Cape_Skill_Earth.name = Earth Mastery Cape
+Cape_Skill_Earth.description = Awarded for mastering Earth.
+
+Cape_Skill_Life.name = Life Mastery Cape
+Cape_Skill_Life.description = Awarded for mastering Life.
+
+Cape_Skill_Void.name = Void Mastery Cape
+Cape_Skill_Void.description = Awarded for mastering Void.
+
 Cape_Skill_Artillery.name = Artillery Mastery Cape
 Cape_Skill_Artillery.description = Awarded for mastering Artillery.
 

@@ -1,0 +1,7 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Cape_Skill_Void.name",
+    "Description": "items.Cape_Skill_Void.description"
+  },
+  "Parent": "Cape_Skill_Magic"
+}
